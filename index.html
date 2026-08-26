@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
     <title>ARIZA YOZISH TARTIBLARI</title>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
     <style>
         :root {
             --maroon-dark: #5c0a13;
@@ -33,6 +35,15 @@
             background: var(--paper-shadow);
             color: var(--ink);
             min-height: 100vh;
+        }
+
+        .lucide {
+            width: 18px;
+            height: 18px;
+            stroke-width: 2.2;
+            vertical-align: middle;
+            display: inline-block;
+            flex-shrink: 0;
         }
 
         header.top {
@@ -75,6 +86,14 @@
             padding: 0;
             text-decoration: underline;
             font-family: inherit;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        header.top .crumb .lucide {
+            width: 14px;
+            height: 14px;
         }
 
         main {
@@ -94,7 +113,7 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 10px;
+            gap: 14px;
             background: linear-gradient(180deg, var(--maroon), var(--maroon-dark));
             color: #fff;
             border: none;
@@ -110,6 +129,18 @@
             width: 100%;
         }
 
+        .menu-item .menu-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .menu-item .menu-icon {
+            color: var(--gold);
+            width: 20px;
+            height: 20px;
+        }
+
         .menu-item:hover {
             filter: brightness(1.08);
         }
@@ -121,8 +152,9 @@
 
         .menu-item .arrow {
             flex: 0 0 auto;
-            font-size: 18px;
             color: var(--gold);
+            width: 20px;
+            height: 20px;
         }
 
         .contact {
@@ -140,7 +172,7 @@
         }
 
         .contact p {
-            margin: 6px 0;
+            margin: 8px 0;
             font-size: 14.5px;
             color: var(--ink);
         }
@@ -161,6 +193,12 @@
             gap: 8px;
             justify-content: center;
             width: 100%;
+        }
+
+        .contact .row .lucide {
+            color: var(--maroon);
+            width: 18px;
+            height: 18px;
         }
 
         /* ---- Detail view ---- */
@@ -197,7 +235,7 @@
 
         .rules li {
             position: relative;
-            padding-left: 18px;
+            padding-left: 20px;
             margin-bottom: 8px;
             font-size: 14.5px;
             line-height: 1.5;
@@ -209,9 +247,13 @@
             left: 0;
             color: var(--maroon);
             font-weight: 800;
+            font-size: 16px;
         }
 
         .warn {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
             background: #fbeeee;
             border-left: 4px solid var(--maroon);
             padding: 12px 14px;
@@ -220,6 +262,13 @@
             border-radius: 6px;
             margin-bottom: 22px;
             line-height: 1.5;
+        }
+
+        .warn .lucide {
+            color: var(--maroon);
+            width: 20px;
+            height: 20px;
+            margin-top: 1px;
         }
 
         .image-card {
@@ -254,7 +303,7 @@
         }
 
         .image-card .image-hint {
-            margin: 12px 0 8px;
+            margin: 12px 0 10px;
             font-size: 13px;
             color: var(--muted);
             font-style: italic;
@@ -277,6 +326,11 @@
             -webkit-tap-highlight-color: transparent;
         }
 
+        .download-btn .lucide {
+            width: 18px;
+            height: 18px;
+        }
+
         .download-btn:hover {
             filter: brightness(1.1);
         }
@@ -288,7 +342,7 @@
         .back-btn {
             display: inline-flex;
             align-items: center;
-            gap: 6px;
+            gap: 8px;
             background: none;
             border: 1.5px solid var(--maroon);
             color: var(--maroon-dark);
@@ -300,6 +354,11 @@
             margin-bottom: 22px;
             font-family: inherit;
             -webkit-tap-highlight-color: transparent;
+        }
+
+        .back-btn .lucide {
+            width: 16px;
+            height: 16px;
         }
 
         .back-btn:hover {
@@ -340,7 +399,7 @@
     <header class="top">
         <h1>Ariza yozish tartiblari</h1>
         <div class="crumb" id="crumb">
-            <button onclick="goHome()">&larr; Bosh sahifaga qaytish</button>
+            <button onclick="goHome()"><i data-lucide="arrow-left"></i> Bosh sahifaga qaytish</button>
         </div>
     </header>
 
@@ -351,10 +410,11 @@
 
             <div class="contact">
                 <h2>Aloqa uchun</h2>
-                <p class="row">📞 <a href="tel:+998555123737">+998 55 512 37 37</a></p>
-                <p class="row">🤖 Rasmiy telegram bot: <a href="https://t.me/isftsamarqand_bot"
+                <p class="row"><i data-lucide="phone"></i> <a href="tel:+998555123737">+998 55 512 37 37</a></p>
+                <p class="row"><i data-lucide="bot"></i> Rasmiy telegram bot: <a href="https://t.me/isftsamarqand_bot"
                         target="_blank">@isftsamarqand_bot</a></p>
-                <p class="row">📢 Rasmiy telegram kanal: <a href="https://t.me/Isft24" target="_blank">@Isft24</a></p>
+                <p class="row"><i data-lucide="send"></i> Rasmiy telegram kanal: <a href="https://t.me/Isft24"
+                        target="_blank">@Isft24</a></p>
             </div>
         </section>
 
@@ -407,7 +467,13 @@
         templates.forEach(t => {
             const btn = document.createElement('button');
             btn.className = 'menu-item';
-            btn.innerHTML = `<span>${t.title}</span><span class="arrow">›</span>`;
+            btn.innerHTML = `
+                <div class="menu-left">
+                    <i data-lucide="file-text" class="menu-icon"></i>
+                    <span>${t.title}</span>
+                </div>
+                <i data-lucide="chevron-right" class="arrow"></i>
+            `;
             btn.onclick = () => showDetail(t.id);
             menuList.appendChild(btn);
         });
@@ -417,22 +483,28 @@
             if (!t) return;
             const detail = document.getElementById('detail');
             detail.innerHTML = `
-    <button class="back-btn" onclick="goHome()">&larr; Orqaga</button>
+    <button class="back-btn" onclick="goHome()"><i data-lucide="arrow-left"></i> Orqaga</button>
     <h2>${t.heading}</h2>
     <p class="lead">Hurmatli talaba, ariza yozish tartiblari bilan diqqat bilan tanishib chiqing!</p>
     <ul class="rules">${t.rules.map(r => `<li>${r}</li>`).join('')}</ul>
-    <div class="warn">Eslatib o'tamiz, arizani yozib botga yuborganingizdan so'ng operatorlarimizga aloqaga chiqib ariza yuborib qo'ydim deb ogohlantirib qo'yishingizni so'raymiz.</div>
+    <div class="warn">
+        <i data-lucide="alert-triangle"></i>
+        <div>Eslatib o'tamiz, arizani yozib botga yuborganingizdan so'ng operatorlarimizga aloqaga chiqib ariza yuborib qo'ydim deb ogohlantirib qo'yishingizni so'raymiz.</div>
+    </div>
     <div class="image-card">
         <div class="image-wrapper">
             <img src="${t.image}" alt="${t.heading}" class="ariza-image" loading="lazy">
         </div>
         <p class="image-hint">Namuna: Ushbu shablon asosida arizani to'ldiring</p>
-        <a href="${t.image}" download="ariza_shabloni.jpg" class="download-btn">📥 Shablon rasmini yuklab olish</a>
+        <a href="${t.image}" download="ariza_shabloni.jpg" class="download-btn"><i data-lucide="download"></i> Shablon rasmini yuklab olish</a>
     </div>
   `;
             document.getElementById('home').style.display = 'none';
             detail.classList.add('show');
             document.getElementById('crumb').classList.add('show');
+            if (window.lucide) {
+                lucide.createIcons();
+            }
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
@@ -440,7 +512,15 @@
             document.getElementById('home').style.display = 'block';
             document.getElementById('detail').classList.remove('show');
             document.getElementById('crumb').classList.remove('show');
+            if (window.lucide) {
+                lucide.createIcons();
+            }
             window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Dastlabki renderda ikonkalar generatsiyasi
+        if (window.lucide) {
+            lucide.createIcons();
         }
     </script>
 
