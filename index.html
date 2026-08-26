@@ -257,11 +257,21 @@
             background: #fbeeee;
             border-left: 4px solid var(--maroon);
             padding: 12px 14px;
-            font-weight: 700;
+            font-weight: 600;
             font-size: 14px;
             border-radius: 6px;
             margin-bottom: 22px;
             line-height: 1.5;
+        }
+
+        .warn a {
+            color: var(--maroon-dark);
+            text-decoration: underline;
+            font-weight: 800;
+        }
+
+        .warn a:hover {
+            color: var(--maroon);
         }
 
         .warn .lucide {
@@ -489,7 +499,7 @@
     <ul class="rules">${t.rules.map(r => `<li>${r}</li>`).join('')}</ul>
     <div class="warn">
         <i data-lucide="alert-triangle"></i>
-        <div>Eslatib o'tamiz, arizani yozib botga yuborganingizdan so'ng operatorlarimizga aloqaga chiqib ariza yuborib qo'ydim deb ogohlantirib qo'yishingizni so'raymiz.</div>
+        <div>Eslatib o‘tamiz: arizani to‘ldirib botga yuborganingizdan so‘ng, <a href="tel:+998555123737">+998 55 512 37 37</a> raqami orqali operatorlarimiz bilan bog‘lanib, ariza yuborganingiz haqida ogohlantirib qo‘yishingizni so‘raymiz.</div>
     </div>
     <div class="image-card">
         <div class="image-wrapper">
